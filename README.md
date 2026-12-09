@@ -2,7 +2,7 @@
 
 A live dashboard for cars running a **MaxxECU** engine controller. Use it as an Android app that talks to the ECU over Bluetooth, or as a web app on any phone, tablet or laptop.
 
-**[Open the web app](https://whoskn0z.github.io/3mr-web/)** · **[Download for Android (3MR.apk)](https://whoskn0z.github.io/3mr-web/3MR.apk)** · Version **1.1.7**
+**[Open the web app](https://whoskn0z.github.io/3mr-web/)** · **[Download for Android (3MR.apk)](https://whoskn0z.github.io/3mr-web/3MR.apk)** · Version **1.1.8**
 
 ---
 
@@ -14,7 +14,7 @@ A live dashboard for cars running a **MaxxECU** engine controller. Use it as an 
 - [Bridge mode: one phone in the car, any screen](#bridge-mode-one-phone-in-the-car-any-screen)
 - [iPhone and iPad](#iphone-and-ipad)
 - [Features](#features)
-- [What's new](#whats-new-in-117)
+- [What's new](#whats-new-in-118)
 - [Permissions and privacy](#permissions-and-privacy)
 - [Check your download](#check-your-download)
 - [BlackBerry 10](#blackberry-10)
@@ -98,6 +98,10 @@ The bridge phone also shares its GPS speed with every browser. Anyone on that Wi
 **Android app only**
 - Direct Bluetooth to the ECU, phone GPS sent to the ECU, data log and ECU error codes (Log and Diag. tabs), bridge mode.
 
+## What's new in 1.1.8
+
+- Smooth, springy animations: the top-bar highlight glides between tabs, pages slide in, menus and dialogs pop in, and the tyre pad pops up. Live values never wait on them.
+
 ## What's new in 1.1.7
 
 - Tyre pressures on the Drive tab start at 35 PSI; tap a tyre to type any value (ALL 4 sets every tyre).
@@ -139,7 +143,7 @@ The bridge phone also shares its GPS speed with every browser. Anyone on that Wi
 ## Check your download
 
 - Signing certificate: `CN=3MR, O=3MR`, SHA-256 `b689f3081c1ae23798ddd7610c10c50d297be27e94111f9883ffee117dd3e135`
-- `3MR.apk` (1.1.7) SHA-256: `6bb64c9439eb970264d40abffec163bc8234ac885b4e7ada4cf7176b59aea7bd`
+- `3MR.apk` (1.1.8) SHA-256: `f15c8d7d20acf9ef40f21f6c043fd3e938877403248a27273310ce3eb4f7d9d8`
 
 ```bash
 shasum -a 256 3MR.apk
