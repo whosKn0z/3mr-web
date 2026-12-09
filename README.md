@@ -2,7 +2,7 @@
 
 A live dashboard for cars running a **MaxxECU** engine controller. Use it as an Android app that talks to the ECU over Bluetooth, or as a web app on any phone, tablet or laptop.
 
-**[Open the web app](https://whoskn0z.github.io/3mr-web/)** · **[Download for Android (3MR.apk)](https://whoskn0z.github.io/3mr-web/3MR.apk)** · Version **1.1.5**
+**[Open the web app](https://whoskn0z.github.io/3mr-web/)** · **[Download for Android (3MR.apk)](https://whoskn0z.github.io/3mr-web/3MR.apk)** · Version **1.1.6**
 
 ---
 
@@ -14,7 +14,7 @@ A live dashboard for cars running a **MaxxECU** engine controller. Use it as an 
 - [Bridge mode: one phone in the car, any screen](#bridge-mode-one-phone-in-the-car-any-screen)
 - [iPhone and iPad](#iphone-and-ipad)
 - [Features](#features)
-- [What's new in 1.1.5](#whats-new-in-115)
+- [What's new](#whats-new-in-116)
 - [Permissions and privacy](#permissions-and-privacy)
 - [Check your download](#check-your-download)
 - [BlackBerry 10](#blackberry-10)
@@ -98,6 +98,10 @@ The bridge phone also shares its GPS speed with every browser. Anyone on that Wi
 **Android app only**
 - Direct Bluetooth to the ECU, phone GPS sent to the ECU, data log and ECU error codes (Log and Diag. tabs), bridge mode.
 
+## What's new in 1.1.6
+
+- New brand art: the 3mr' monkey in the top bar, as the app icon and on this site.
+
 ## What's new in 1.1.5
 
 **New**
@@ -130,7 +134,7 @@ The bridge phone also shares its GPS speed with every browser. Anyone on that Wi
 ## Check your download
 
 - Signing certificate: `CN=3MR, O=3MR`, SHA-256 `b689f3081c1ae23798ddd7610c10c50d297be27e94111f9883ffee117dd3e135`
-- `3MR.apk` (1.1.5) SHA-256: `b9368ad2535749ad8cd72271520f9f662c1aeeda20460e670cfc05ab2d0e6546`
+- `3MR.apk` (1.1.6) SHA-256: `65b89e045ffebb063fb16ab47ae86545437a24198ce99fc8876476689ce93991`
 
 ```bash
 shasum -a 256 3MR.apk
